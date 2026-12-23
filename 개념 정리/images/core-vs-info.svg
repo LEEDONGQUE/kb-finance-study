@@ -8,13 +8,13 @@
 <rect x="25" y="300" width="230" height="150" rx="12" fill="#eceff1" stroke="#37474f" stroke-width="2.5"/>
 <text x="140.0" y="334" font-size="18" fill="#37474f" font-weight="700" text-anchor="middle">🔌 대외계 (연결)</text>
 <text x="140.0" y="364" font-size="15" fill="#222" font-weight="400" text-anchor="middle">다른 은행으로 송금</text>
-<text x="140.0" y="389" font-size="15" fill="#222" font-weight="400" text-anchor="middle">카드사·신용평가사</text>
+<text x="140.0" y="389" font-size="15" fill="#222" font-weight="400" text-anchor="middle">카드사, 신용평가사</text>
 <text x="140.0" y="414" font-size="15" fill="#222" font-weight="400" text-anchor="middle">바깥 기관과 통신</text>
 <rect x="345" y="85" width="330" height="365" rx="12" fill="#ffebee" stroke="#c62828" stroke-width="2.5"/>
 <text x="510.0" y="119" font-size="21" fill="#c62828" font-weight="700" text-anchor="middle">💰 계정계 = 계산대</text>
 <text x="510.0" y="149" font-size="15" fill="#222" font-weight="400" text-anchor="middle">&quot;지금 잔액이 얼마지?&quot;</text>
 <text x="510.0" y="174" font-size="15" fill="#222" font-weight="400" text-anchor="middle"></text>
-<text x="510.0" y="199" font-size="15" fill="#222" font-weight="400" text-anchor="middle">입금·출금·대출 실행</text>
+<text x="510.0" y="199" font-size="15" fill="#222" font-weight="400" text-anchor="middle">입금, 출금, 대출 실행</text>
 <text x="510.0" y="224" font-size="15" fill="#222" font-weight="400" text-anchor="middle">한 건씩, 바로, 정확하게</text>
 <text x="510.0" y="249" font-size="15" fill="#222" font-weight="400" text-anchor="middle"></text>
 <text x="510.0" y="274" font-size="15" fill="#222" font-weight="400" text-anchor="middle">[거래 한 줄]</text>
@@ -26,7 +26,7 @@
 <text x="1040.0" y="119" font-size="21" fill="#1565c0" font-weight="700" text-anchor="middle">📊 정보계 = 본사 분석실</text>
 <text x="1040.0" y="149" font-size="15" fill="#222" font-weight="400" text-anchor="middle">&quot;요즘 장사가 잘되나?&quot;</text>
 <text x="1040.0" y="174" font-size="15" fill="#222" font-weight="400" text-anchor="middle"></text>
-<text x="1040.0" y="199" font-size="15" fill="#222" font-weight="400" text-anchor="middle">통계·보고서·고객 분석</text>
+<text x="1040.0" y="199" font-size="15" fill="#222" font-weight="400" text-anchor="middle">통계, 보고서, 고객 분석</text>
 <text x="1040.0" y="224" font-size="15" fill="#222" font-weight="400" text-anchor="middle">여러 건을 모아서, 요약해서</text>
 <text x="1040.0" y="249" font-size="15" fill="#222" font-weight="400" text-anchor="middle"></text>
 <text x="1040.0" y="274" font-size="15" fill="#222" font-weight="400" text-anchor="middle">[요약 한 줄]</text>
@@ -37,7 +37,7 @@
 <polyline points="257,160 340,160" fill="none" stroke="#455a64" stroke-width="3.5" marker-end="url(#a)"/>
 <polyline points="257,375 340,375" fill="none" stroke="#455a64" stroke-width="3.5" marker-end="url(#a)"/>
 <polyline points="677,265 860,265" fill="none" stroke="#455a64" stroke-width="3.5" marker-end="url(#a)"/>
-<text x="768" y="225" font-size="17" fill="#37474f" font-weight="700" text-anchor="middle">🚚 복사·정리</text>
+<text x="768" y="225" font-size="17" fill="#37474f" font-weight="700" text-anchor="middle">🚚 복사, 정리</text>
 <text x="768" y="248" font-size="14" fill="#222" font-weight="400" text-anchor="middle">(예: 매일 밤)</text>
 <text x="768" y="295" font-size="16" fill="#37474f" font-weight="700" text-anchor="middle">ETL</text>
 <rect x="345" y="500" width="330" height="125" rx="12" fill="#fff8e1" stroke="#ef6c00" stroke-width="2.5"/>

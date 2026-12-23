@@ -6,7 +6,7 @@
 <text x="205" y="98" font-size="20" fill="#e65100" text-anchor="middle" font-weight="700">🌐 바깥 세상 (인터넷)</text>
 <rect x="45" y="120" width="320" height="115" rx="10" fill="#fff" stroke="#ef6c00" stroke-width="2"/>
 <text x="205.0" y="152" font-size="17" fill="#111" text-anchor="middle" font-weight="700">☁️ 외부 AI</text>
-<text x="205.0" y="179" font-size="14" fill="#333" text-anchor="middle" font-weight="400">클로드·챗GPT 같은 AI</text>
+<text x="205.0" y="179" font-size="14" fill="#333" text-anchor="middle" font-weight="400">클로드, 챗GPT 같은 AI</text>
 <text x="205.0" y="201" font-size="14" fill="#333" text-anchor="middle" font-weight="400">AI 회사 쪽 서버에서 돌아감</text>
 <rect x="45" y="310" width="320" height="115" rx="10" fill="#fff" stroke="#ef6c00" stroke-width="2"/>
 <text x="205.0" y="342" font-size="17" fill="#111" text-anchor="middle" font-weight="700">☁️ 허가받은 외부 AI</text>
@@ -14,7 +14,7 @@
 <text x="205.0" y="391" font-size="14" fill="#333" text-anchor="middle" font-weight="400">클라우드 안의 AI</text>
 <rect x="45" y="520" width="320" height="125" rx="10" fill="#fff" stroke="#ef6c00" stroke-width="2"/>
 <text x="205.0" y="552" font-size="17" fill="#111" text-anchor="middle" font-weight="700">🖥️ 인터넷용 PC</text>
-<text x="205.0" y="579" font-size="14" fill="#333" text-anchor="middle" font-weight="400">뉴스·시장 자료 검색용</text>
+<text x="205.0" y="579" font-size="14" fill="#333" text-anchor="middle" font-weight="400">뉴스, 시장 자료 검색용</text>
 <text x="205.0" y="601" font-size="14" fill="#333" text-anchor="middle" font-weight="400">고객 정보를 넣지 않음</text>
 <rect x="415" y="65" width="70" height="620" fill="#8d6e63"/>
 <line x1="415" x2="485" y1="85" y2="85" stroke="#d7ccc8" stroke-width="1.5"/>
@@ -63,19 +63,19 @@
 <rect x="545" y="120" width="250" height="120" rx="10" fill="#fff" stroke="#2e7d32" stroke-width="2"/>
 <text x="670.0" y="152" font-size="17" fill="#111" text-anchor="middle" font-weight="700">🖥️ 업무용 PC</text>
 <text x="670.0" y="179" font-size="14" fill="#333" text-anchor="middle" font-weight="400">대출 담당 김대리의 자리</text>
-<text x="670.0" y="201" font-size="14" fill="#333" text-anchor="middle" font-weight="400">고객 정보·심사 화면</text>
+<text x="670.0" y="201" font-size="14" fill="#333" text-anchor="middle" font-weight="400">고객 정보, 심사 화면</text>
 <rect x="535" y="290" width="670" height="380" rx="10" fill="#c8e6c9" stroke="#1b5e20" stroke-width="2" stroke-dasharray="8 5"/>
 <text x="715" y="320" font-size="17" fill="#1b5e20" text-anchor="middle" font-weight="700">🔒 전산실 (서버가 모인 가장 안쪽 방)</text>
 <rect x="870" y="120" width="320" height="120" rx="10" fill="#fff" stroke="#2e7d32" stroke-width="2"/>
 <text x="1030.0" y="152" font-size="17" fill="#111" text-anchor="middle" font-weight="700">🗄️ 문서 서버</text>
-<text x="1030.0" y="179" font-size="14" fill="#333" text-anchor="middle" font-weight="400">사내 규정·업무 매뉴얼</text>
+<text x="1030.0" y="179" font-size="14" fill="#333" text-anchor="middle" font-weight="400">사내 규정, 업무 매뉴얼</text>
 <text x="1030.0" y="201" font-size="14" fill="#333" text-anchor="middle" font-weight="400">AI가 찾아 읽는 자료 (RAG)</text>
 <rect x="560" y="345" width="290" height="120" rx="10" fill="#fff" stroke="#c62828" stroke-width="2"/>
 <text x="705.0" y="377" font-size="17" fill="#111" text-anchor="middle" font-weight="700">💰 계정계 서버</text>
-<text x="705.0" y="404" font-size="14" fill="#333" text-anchor="middle" font-weight="400">예금·대출 장부 (원장 DB)</text>
+<text x="705.0" y="404" font-size="14" fill="#333" text-anchor="middle" font-weight="400">예금, 대출 장부 (원장 DB)</text>
 <text x="705.0" y="426" font-size="14" fill="#333" text-anchor="middle" font-weight="400">은행의 심장, 가장 강하게 보호</text>
 <rect x="890" y="345" width="290" height="120" rx="10" fill="#fff" stroke="#1565c0" stroke-width="2"/>
-<text x="1035.0" y="377" font-size="17" fill="#111" text-anchor="middle" font-weight="700">🤖 GPU·NPU 서버</text>
+<text x="1035.0" y="377" font-size="17" fill="#111" text-anchor="middle" font-weight="700">🤖 GPU, NPU 서버</text>
 <text x="1035.0" y="404" font-size="14" fill="#333" text-anchor="middle" font-weight="400">설치한 공개 AI가 사는 곳</text>
 <text x="1035.0" y="426" font-size="14" fill="#333" text-anchor="middle" font-weight="400">질문을 받아 답을 만듦 (추론)</text>
 <rect x="560" y="520" width="290" height="120" rx="10" fill="#fff" stroke="#555" stroke-width="2"/>
@@ -83,7 +83,7 @@
 <text x="705.0" y="579" font-size="14" fill="#333" text-anchor="middle" font-weight="400">검사를 통과한 AI 파일 보관</text>
 <text x="705.0" y="601" font-size="14" fill="#333" text-anchor="middle" font-weight="400">문제가 생기면 옛 버전으로</text>
 <rect x="890" y="520" width="290" height="120" rx="10" fill="#fff" stroke="#555" stroke-width="2"/>
-<text x="1035.0" y="552" font-size="17" fill="#111" text-anchor="middle" font-weight="700">📝 기록·감시 서버</text>
+<text x="1035.0" y="552" font-size="17" fill="#111" text-anchor="middle" font-weight="700">📝 기록, 감시 서버</text>
 <text x="1035.0" y="579" font-size="14" fill="#333" text-anchor="middle" font-weight="400">누가 무엇을 물었는지 저장</text>
 <text x="1035.0" y="601" font-size="14" fill="#333" text-anchor="middle" font-weight="400">개인정보가 새는지 감시</text>
 <polyline points="545,180 370,180" fill="none" stroke="#c62828" stroke-width="3.5" stroke-dasharray="8 6" marker-end="url(#r)"/>
