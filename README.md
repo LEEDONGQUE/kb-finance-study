@@ -37,6 +37,7 @@ mindmap
 |---|---|
 | [`daily/`](daily/) | 날짜별 기사 요약 (`YYYY-MM-DD-news.md`, `YYYY-MM-DD-uppity.md`) |
 | [`기사 분석/`](기사%20분석/) | 한 주제를 그림과 예시로 깊게 정리한 글 |
+| [`개념 정리/`](개념%20정리/) | 금융 AI 개념을 상황 예시로 풀어 쓴 글 |
 | [`ideas/bootcamp.md`](ideas/bootcamp.md) | 부트캠프 프로젝트 아이디어 모음 |
 | [`ideas/hackathon.md`](ideas/hackathon.md) | 금융권 해커톤 아이디어 모음 |
 | [`glossary.md`](glossary.md) | 지금까지 나온 금융 용어 사전 |

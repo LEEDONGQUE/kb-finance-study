@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif" role="img"><title>AI 서비스 빙산</title><rect width="1200" height="760" fill="#eaf6ff"/><rect y="270" width="1200" height="490" fill="#90caf9"/>
+<polygon points="600,85 700,175 760,270 440,270 520,160" fill="#ffffff" stroke="#546e7a" stroke-width="3"/>
+<polygon points="440,270 760,270 1010,350 1090,520 960,700 260,700 110,520 200,350" fill="#e3f2fd" stroke="#1565c0" stroke-width="3"/>
+<line x1="0" x2="1200" y1="270" y2="270" stroke="#1565c0" stroke-width="4"/>
+<text x="600" y="45" font-size="25" fill="#111" font-weight="700" text-anchor="middle">AI 서비스는 빙산이다: 눈에 보이는 것은 AI 모델뿐</text>
+<text x="600" y="195" font-size="21" fill="#111" font-weight="700" text-anchor="middle">🤖 AI 모델</text>
+<text x="600" y="225" font-size="15" fill="#222" font-weight="400" text-anchor="middle">&quot;답변을 잘하네!&quot;</text>
+<text x="1000" y="170" font-size="18" fill="#37474f" font-weight="700" text-anchor="middle">PoC에서 보이는 부분</text>
+<text x="1000" y="196" font-size="15" fill="#222" font-weight="400" text-anchor="middle">직원 20명, 문서 100개</text>
+<text x="1010" y="305" font-size="18" fill="#0d47a1" font-weight="700" text-anchor="middle">전사 확산에 필요한 부분</text>
+<rect x="165" y="370" width="270" height="215" rx="12" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+<text x="300" y="408" font-size="20" fill="#2e7d32" font-weight="700" text-anchor="middle">🗂️ 데이터 체계</text>
+<text x="300" y="445" font-size="16" fill="#222" font-weight="400" text-anchor="middle">고객 번호와 이름표 통일</text>
+<text x="300" y="478" font-size="16" fill="#222" font-weight="400" text-anchor="middle">최신 규정만 골라 두기</text>
+<text x="300" y="511" font-size="16" fill="#222" font-weight="400" text-anchor="middle">누가 무엇을 볼지 권한</text>
+<text x="300" y="544" font-size="16" fill="#222" font-weight="400" text-anchor="middle">중요도에 따라 등급 나누기</text>
+<rect x="465" y="370" width="270" height="215" rx="12" fill="#fff" stroke="#1565c0" stroke-width="3"/>
+<text x="600" y="408" font-size="20" fill="#1565c0" font-weight="700" text-anchor="middle">🏗️ 인프라</text>
+<text x="600" y="445" font-size="16" fill="#222" font-weight="400" text-anchor="middle">GPU·NPU 서버</text>
+<text x="600" y="478" font-size="16" fill="#222" font-weight="400" text-anchor="middle">저장 장치와 네트워크</text>
+<text x="600" y="511" font-size="16" fill="#222" font-weight="400" text-anchor="middle">전기와 냉각</text>
+<text x="600" y="544" font-size="16" fill="#222" font-weight="400" text-anchor="middle">고장 나면 대신할 서버</text>
+<rect x="765" y="370" width="270" height="215" rx="12" fill="#fff" stroke="#e65100" stroke-width="3"/>
+<text x="900" y="408" font-size="20" fill="#e65100" font-weight="700" text-anchor="middle">💰 비용 구조</text>
+<text x="900" y="445" font-size="16" fill="#222" font-weight="400" text-anchor="middle">쓸수록 늘어나는 AI 비용</text>
+<text x="900" y="478" font-size="16" fill="#222" font-weight="400" text-anchor="middle">기존 시스템 유지보수비</text>
+<text x="900" y="511" font-size="16" fill="#222" font-weight="400" text-anchor="middle">아낄 곳과 쓸 곳 정하기</text>
+<text x="900" y="544" font-size="16" fill="#222" font-weight="400" text-anchor="middle">효과(ROI) 재기</text>
+<text x="600" y="635" font-size="20" fill="#111" font-weight="700" text-anchor="middle">🧭 거버넌스: 누가 정하고, 누가 책임지고, 언제 멈출까?</text>
+<text x="600" y="668" font-size="15" fill="#222" font-weight="400" text-anchor="middle">세 가지를 하나로 묶는 약속</text>
+<text x="600" y="738" font-size="14" fill="#0d47a1" font-weight="400" text-anchor="middle">이해를 돕기 위해 직접 만든 비유 그림</text>
+</svg>
