@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif" role="img" aria-label="AI 에이전트를 쓰면 커밋은 240% 늘지만 프로젝트는 80%, 실제 릴리스는 30%만 늘어난다. 사람이 검토하고 승인하는 단계가 병목이다">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="40" y="42" font-size="22" font-weight="700" fill="#1f2937">1. 코드는 쏟아지는데 출시는 조금만 늘었다</text>
+<text x="40" y="68" font-size="14" fill="#4b5563">자율형 AI 에이전트를 쓴 뒤 늘어난 비율 (NBER 논문 35275)</text>
+<text x="190" y="115" font-size="16" text-anchor="end" fill="#1f2937">코드 저장(커밋)</text>
+<rect x="205" y="92" width="576" height="34" rx="4" fill="#60a5fa"/>
+<text x="791" y="115" font-size="17" font-weight="700" fill="#1f2937">+240%</text>
+<text x="190" y="165" font-size="16" text-anchor="end" fill="#1f2937">프로젝트 수</text>
+<rect x="205" y="142" width="192" height="34" rx="4" fill="#93c5fd"/>
+<text x="407" y="165" font-size="17" font-weight="700" fill="#1f2937">+80%</text>
+<text x="190" y="215" font-size="16" text-anchor="end" fill="#1f2937">실제 출시(릴리스)</text>
+<rect x="205" y="192" width="72" height="34" rx="4" fill="#f59e0b"/>
+<text x="287" y="215" font-size="17" font-weight="700" fill="#1f2937">+30%</text>
+<line x1="40" y1="262" x2="860" y2="262" stroke="#e5e7eb" stroke-width="2"/>
+<text x="40" y="300" font-size="22" font-weight="700" fill="#1f2937">2. 왜? 넓은 길이 좁은 문 앞에서 막힌다</text>
+<polygon points="50,335 420,335 480,385 480,415 420,465 50,465" fill="#dbeafe"/>
+<rect x="480" y="385" width="130" height="30" fill="#f59e0b"/>
+<polygon points="610,385 660,372 850,372 850,428 660,428 610,415" fill="#dcfce7"/>
+<text x="235" y="393" font-size="19" font-weight="700" text-anchor="middle" fill="#1e3a8a">AI가 만든 코드</text>
+<text x="235" y="420" font-size="15" text-anchor="middle" fill="#1e3a8a">빠르고 많다</text>
+<text x="545" y="406" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937">사람의 확인</text>
+<text x="545" y="366" font-size="15" font-weight="700" text-anchor="middle" fill="#b45309">좁은 문</text>
+<text x="545" y="442" font-size="14" text-anchor="middle" fill="#4b5563">검토, 테스트, 승인</text>
+<text x="752" y="406" font-size="17" font-weight="700" text-anchor="middle" fill="#166534">고객에게 출시</text>
+<text x="450" y="500" font-size="15" text-anchor="middle" fill="#1f2937">문을 없애면 사고가 나고, 그대로 두면 줄이 길어진다. 그래서 은행은 문을 튼튼하고 빠르게 만들려 한다</text>
+</svg>
